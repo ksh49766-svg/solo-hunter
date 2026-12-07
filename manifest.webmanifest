@@ -1,0 +1,26 @@
+{
+ "name": "솔로 헌터: 그림자 군주 · Solo Hunter: Shadow Monarch",
+ "short_name": "솔로 헌터",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#05070f",
+ "theme_color": "#05070f",
+ "description": "최약체 헌터만이 시스템을 얻었다. 게이트를 공략하고 그림자 군단을 일으켜라 — 3D 액션 RPG",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
